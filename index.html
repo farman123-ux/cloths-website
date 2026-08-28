@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURA MENSWEAR | Handcrafted Menswear & Streetwear</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle navigation">
+                <i class="fa-solid fa-bars-staggered"></i>
+            </button>
+
+            <a href="#" class="brand-logo">
+                <span class="logo-accent">AURA</span> MENSWEAR
+            </a>
+
+            <nav class="nav-links" id="nav-links">
+                <a href="#hero" class="nav-link active">Home</a>
+                <a href="#categories" class="nav-link">Categories</a>
+                <a href="#products" class="nav-link">New Arrivals</a>
+                <a href="#lookbook" class="nav-link">Lookbook</a>
+                <a href="#flash-sale" class="nav-link">Clearance</a>
+            </nav>
+
+            <div class="nav-actions">
+                <div class="search-box">
+                    <input type="text" id="search-input" placeholder="Search jackets, hoodies..." aria-label="Search">
+                    <button id="search-btn" aria-label="Search Button"><i
+                            class="fa-solid fa-magnifying-glass"></i></button>
+                </div>
+
+                <button class="action-btn cart-btn" id="cart-trigger" title="Shopping Cart">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="badge" id="cart-count">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="hero" id="hero">
+            <div class="hero-bg-overlay"></div>
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="hero-subtitle"><i class="fa-solid fa-sparkles"></i> AUTUMN / WINTER 2026 DROP</span>
+                    <h1 class="hero-title">Precision Tailoring & <span class="highlight-text">Urban Cuts.</span></h1>
+                    <p class="hero-description">
+                        Handcrafted clothing designed for modern life. Heavyweight organic cottons, tailored outerwear,
+                        and Italian leather built with timeless craftsmanship.
+                    </p>
+                    <div class="hero-cta-group">
+                        <a href="#products" class="btn btn-primary">
+                            <span>Explore New Drops</span> <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <a href="#lookbook" class="btn btn-secondary">
+                            <span>View Lookbook</span>
+                        </a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">50K+</span>
+                            <span class="stat-label">Satisfied Buyers</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item">
+                            <span class="stat-number">4.9 ★</span>
+                            <span class="stat-label">Verified Reviews</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item">
+                            <span class="stat-number">100%</span>
+                            <span class="stat-label">Organic Cotton</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="hero-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?q=80&w=1200&auto=format&fit=crop"
+                            alt="Aura Clothing Collection Display" class="hero-img">
+                        <div class="hero-floating-card card-1">
+                            <div class="floating-icon"><i class="fa-solid fa-fire"></i></div>
+                            <div class="floating-text">
+                                <strong>Featured Piece</strong>
+                                <span>Tailored Wool Blazer</span>
+                            </div>
+                        </div>
+                        <div class="hero-floating-card card-2">
+                            <div class="floating-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                            <div class="floating-text">
+                                <strong>Ethical Milled</strong>
+                                <span>100% Normandy Linen</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="perks-bar">
+            <div class="container perks-grid">
+                <div class="perk-card">
+                    <div class="perk-icon"><i class="fa-solid fa-truck-fast"></i></div>
+                    <div class="perk-info">
+                        <h3>Express Shipping</h3>
+                        <p>Complimentary on orders above Rs. 8,000</p>
+                    </div>
+                </div>
+                <div class="perk-card">
+                    <div class="perk-icon"><i class="fa-solid fa-arrow-rotate-left"></i></div>
+                    <div class="perk-info">
+                        <h3>30-Day Returns</h3>
+                        <p>Hassle-free return policy</p>
+                    </div>
+                </div>
+                <div class="perk-card">
+                    <div class="perk-icon"><i class="fa-solid fa-seedling"></i></div>
+                    <div class="perk-info">
+                        <h3>Sustainable Fabrics</h3>
+                        <p>100% organic cotton & leather</p>
+                    </div>
+                </div>
+                <div class="perk-card">
+                    <div class="perk-icon"><i class="fa-solid fa-headset"></i></div>
+                    <div class="perk-info">
+                        <h3>Style Concierge</h3>
+                        <p>Personal fit assistance 24/7</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="categories section-padding" id="categories">
+            <div class="container">
+                <div class="section-header center">
+                    <span class="section-tagline">CURATED SELECTION</span>
+                    <h2 class="section-title">Shop by Category</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="category-grid">
+                    <div class="category-card" data-category="streetwear">
+                        <img src="https://images.unsplash.com/photo-1556905055-8f358a7a47b2?q=80&w=800&auto=format&fit=crop"
+                            alt="Streetwear Hoodies & Tops">
+                        <div class="category-overlay">
+                            <span class="cat-count">18 Items</span>
+                            <h3>Urban Streetwear</h3>
+                            <a href="#products" class="cat-link filter-trigger" data-filter="streetwear">Explore
+                                Collection <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="category-card" data-category="outerwear">
+                        <img src="https://images.unsplash.com/photo-1548883354-7622d03aca27?q=80&w=800&auto=format&fit=crop"
+                            alt="Luxury Outerwear & Coats">
+                        <div class="category-overlay">
+                            <span class="cat-count">24 Items</span>
+                            <h3>Luxe Outerwear</h3>
+                            <a href="#products" class="cat-link filter-trigger" data-filter="outerwear">Explore
+                                Collection <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="category-card" data-category="suits">
+                        <img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?q=80&w=800&auto=format&fit=crop"
+                            alt="Suits & Blazers">
+                        <div class="category-overlay">
+                            <span class="cat-count">15 Items</span>
+                            <h3>Suits & Tailoring</h3>
+                            <a href="#products" class="cat-link filter-trigger" data-filter="suits">Explore Collection
+                                <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="category-card" data-category="casual">
+                        <img src="https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?q=80&w=800&auto=format&fit=crop"
+                            alt="Casual Shirts & Tops">
+                        <div class="category-overlay">
+                            <span class="cat-count">32 Items</span>
+                            <h3>Casual Shirts & Tops</h3>
+                            <a href="#products" class="cat-link filter-trigger" data-filter="casual">Explore Collection
+                                <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="products section-padding" id="products">
+            <div class="container">
+                <div class="section-header center">
+                    <span class="section-tagline">AUTUMN / WINTER RELEASES</span>
+                    <h2 class="section-title">New Apparel Arrivals</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="filter-tabs">
+                    <button class="filter-btn active" data-filter="all">All New Arrivals</button>
+                    <button class="filter-btn" data-filter="new">New Drops</button>
+                    <button class="filter-btn" data-filter="bestseller">Best Sellers</button>
+                    <button class="filter-btn" data-filter="outerwear">Outerwear</button>
+                    <button class="filter-btn" data-filter="streetwear">Streetwear</button>
+                    <button class="filter-btn" data-filter="suits">Suits & Tailoring</button>
+                </div>
+
+                <div class="product-grid" id="product-grid"></div>
+            </div>
+        </section>
+
+        <section class="flash-sale section-padding" id="flash-sale">
+            <div class="container flash-sale-container">
+                <div class="flash-sale-content">
+                    <span class="flash-badge"><i class="fa-solid fa-bolt"></i> LIMITED BATCH CLEARANCE</span>
+                    <h2>Mid-Season Outerwear Sale</h2>
+                    <p>Take up to 40% off selected heavyweight coats, leather jackets, and cashmere knits. Use code
+                        <strong>AURA2026</strong> at checkout.</p>
+
+                    <div class="countdown-wrapper">
+                        <div class="countdown-box">
+                            <span id="hours">14</span>
+                            <small>Hours</small>
+                        </div>
+                        <span class="colon">:</span>
+                        <div class="countdown-box">
+                            <span id="minutes">42</span>
+                            <small>Mins</small>
+                        </div>
+                        <span class="colon">:</span>
+                        <div class="countdown-box">
+                            <span id="seconds">58</span>
+                            <small>Secs</small>
+                        </div>
+                    </div>
+
+                    <div class="flash-action">
+                        <a href="#products" class="btn btn-sale">Claim Discount <i
+                                class="fa-solid fa-arrow-right"></i></a>
+                        <button class="btn btn-copy" id="copy-code-btn" data-code="AURA2026">
+                            <i class="fa-regular fa-copy"></i> Code: AURA2026
+                        </button>
+                    </div>
+                </div>
+                <div class="flash-sale-image">
+                    <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?q=80&w=900&auto=format&fit=crop"
+                        alt="Clothing Collection Banner">
+                </div>
+            </div>
+        </section>
+
+        <section class="lookbook section-padding" id="lookbook">
+            <div class="container">
+                <div class="section-header center">
+                    <span class="section-tagline">STREET STYLE INSPIRATION</span>
+                    <h2 class="section-title">Apparel Showcase</h2>
+                    <p class="section-sub">Explore our curated flat lays, studio clothing sets, and fabric textures.</p>
+                </div>
+                <div class="lookbook-grid">
+                    <div class="lookbook-card">
+                        <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?q=80&w=700&auto=format&fit=crop"
+                            alt="Apparel Outfit Flat Lay">
+                        <div class="lookbook-overlay">
+                            <span>Streetwear Outfit Set</span>
+                            <div class="tags">#OrganicCotton #AuraApparel</div>
+                        </div>
+                    </div>
+                    <div class="lookbook-card">
+                        <img src="https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?q=80&w=700&auto=format&fit=crop"
+                            alt="Wardrobe Hanger Collection">
+                        <div class="lookbook-overlay">
+                            <span>Tailored Coat Collection</span>
+                            <div class="tags">#Heavyweight #AuraStyle</div>
+                        </div>
+                    </div>
+                    <div class="lookbook-card">
+                        <img src="https://images.unsplash.com/photo-1603252109303-2751441dd157?q=80&w=700&auto=format&fit=crop"
+                            alt="Folded Shirts Set">
+                        <div class="lookbook-overlay">
+                            <span>Linen & Cotton Shirts</span>
+                            <div class="tags">#LinenVibes #AuraLuxe</div>
+                        </div>
+                    </div>
+                    <div class="lookbook-card">
+                        <img src="https://images.unsplash.com/photo-1548883354-7622d03aca27?q=80&w=700&auto=format&fit=crop"
+                            alt="Minimalist Jacket Display">
+                        <div class="lookbook-overlay">
+                            <span>Leather & Wool Jackets</span>
+                            <div class="tags">#WinterOuterwear #AuraApparel</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="testimonials section-padding">
+            <div class="container">
+                <div class="section-header center">
+                    <span class="section-tagline">VERIFIED BUYER REVIEWS</span>
+                    <h2 class="section-title">What Buyers Say</h2>
+                </div>
+
+                <div class="testimonial-grid">
+                    <div class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p class="review-text">"The cut of the wool blazer is unmatched. High quality lining, heavy
+                            fabric drape, and sharp shoulder structure. Worth every dollar."</p>
+                        <div class="reviewer">
+                            <div class="reviewer-badge"><i class="fa-solid fa-user-check"></i></div>
+                            <div>
+                                <strong>Marcus V.</strong>
+                                <span>Verified Buyer — New York</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p class="review-text">"Fast express delivery. The French linen resort shirt feels lightweight
+                            and premium. Highly recommend for warm weather layering."</p>
+                        <div class="reviewer">
+                            <div class="reviewer-badge"><i class="fa-solid fa-user-check"></i></div>
+                            <div>
+                                <strong>Ethan R.</strong>
+                                <span>Verified Buyer — London</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p class="review-text">"The Italian leather biker jacket fits perfectly. Quality zippers, supple
+                            leather texture, and feels twice as expensive as it costs."</p>
+                        <div class="reviewer">
+                            <div class="reviewer-badge"><i class="fa-solid fa-user-check"></i></div>
+                            <div>
+                                <strong>Julian S.</strong>
+                                <span>Verified Buyer — Sydney</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="newsletter section-padding">
+            <div class="container newsletter-box">
+                <div class="newsletter-content">
+                    <h2>Join the Private Members Club</h2>
+                    <p>Subscribe for priority access to seasonal drops, private sales, and 15% off your first order.</p>
+                </div>
+                <form class="newsletter-form" id="newsletter-form">
+                    <div class="input-group">
+                        <i class="fa-regular fa-envelope"></i>
+                        <input type="email" id="newsletter-email" placeholder="Enter your email address..." required>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col brand-col">
+                <a href="#" class="brand-logo footer-logo">
+                    <span class="logo-accent">AURA</span> MENSWEAR
+                </a>
+                <p>Crafting timeless menswear with ethically sourced fabrics, sharp tailoring, and modern urban
+                    aesthetics.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                    <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>Collections</h4>
+                <ul>
+                    <li><a href="#hero">Autumn/Winter 2026</a></li>
+                    <li><a href="#categories">Shop Categories</a></li>
+                    <li><a href="#products">New Arrivals</a></li>
+                    <li><a href="#flash-sale">Limited Clearance</a></li>
+                    <li><a href="#lookbook">Community Lookbook</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Customer Support</h4>
+                <ul>
+                    <li><a href="#">Order Tracking</a></li>
+                    <li><a href="#">Shipping & Delivery</a></li>
+                    <li><a href="#">30-Day Returns</a></li>
+                    <li><a href="#">Men's Size Guide</a></li>
+                    <li><a href="#">FAQ & Support</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Flagship Atelier</h4>
+                <ul class="contact-info">
+                    <li><i class="fa-solid fa-location-dot"></i> 742 Fashion Avenue, Soho, NY 10012</li>
+                    <li><i class="fa-solid fa-phone"></i> +1 (800) 555-AURA</li>
+                    <li><i class="fa-solid fa-envelope"></i> concierge@auramenswear.com</li>
+                    <li><i class="fa-regular fa-clock"></i> Mon-Sat: 9am - 8pm EST</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container bottom-flex">
+                <p>&copy; 2026 AURA MENSWEAR. All Rights Reserved. Handcrafted for modern gentlemen.</p>
+                <div class="payment-methods">
+                    <i class="fa-brands fa-cc-visa"></i>
+                    <i class="fa-brands fa-cc-mastercard"></i>
+                    <i class="fa-brands fa-cc-apple-pay"></i>
+                    <i class="fa-brands fa-cc-paypal"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <aside class="cart-drawer" id="cart-drawer">
+        <div class="cart-header">
+            <h3>Shopping Bag (<span id="cart-drawer-count">0</span>)</h3>
+            <button class="close-cart" id="close-cart"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+
+        <div class="free-shipping-bar">
+            <p id="shipping-msg">Add <strong>Rs. 8,000</strong> more to get FREE express shipping!</p>
+            <div class="progress-track">
+                <div class="progress-fill" id="shipping-progress" style="width: 0%;"></div>
+            </div>
+        </div>
+
+        <div class="cart-items" id="cart-items"></div>
+
+        <div class="cart-footer">
+            <div class="cart-subtotal">
+                <span>Subtotal:</span>
+                <strong id="cart-subtotal-price">Rs. 0</strong>
+            </div>
+            <p class="taxes-notice">Taxes and shipping calculated at checkout.</p>
+            <button class="btn btn-checkout" id="checkout-btn">
+                <span>Proceed to Secure Checkout</span> <i class="fa-solid fa-lock"></i>
+            </button>
+        </div>
+    </aside>
+
+    <div class="modal-overlay" id="modal-overlay"></div>
+    <div class="quick-view-modal" id="quick-view-modal">
+        <button class="close-modal" id="close-modal"><i class="fa-solid fa-xmark"></i></button>
+        <div class="modal-body" id="modal-body"></div>
+    </div>
+
+    <div class="toast-container" id="toast-container"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
